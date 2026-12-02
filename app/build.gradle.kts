@@ -7,13 +7,13 @@ plugins {
 
 android {
     namespace = "com.shubhamsinha2009.cartube"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.shubhamsinha2009.cartube"
         minSdk = 29
-        targetSdk = 35
-        versionCode = 13
-        versionName = "1.7"
+        targetSdk = 36
+        versionCode = 14
+        versionName = "1.8"
     }
     signingConfigs {
         val propsFile = rootProject.file("keystore.properties")
