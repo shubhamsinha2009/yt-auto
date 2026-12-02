@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -16,7 +18,7 @@ android {
     signingConfigs {
         val propsFile = rootProject.file("keystore.properties")
         if (propsFile.exists()) {
-            val props = java.util.Properties().apply { propsFile.inputStream().use(::load) }
+            val props = Properties().apply { propsFile.inputStream().use { load(it) } }
             create("release") {
                 storeFile = rootProject.file(props.getProperty("storeFile"))
                 storePassword = props.getProperty("storePassword")
