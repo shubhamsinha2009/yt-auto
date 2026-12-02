@@ -4,10 +4,10 @@ plugins {
 }
 
 android {
-    namespace = "dev.begati.youtubeauto"
+    namespace = "com.shubhamsinha2009.cartube"
     compileSdk = 35
     defaultConfig {
-        applicationId = "dev.begati.youtubeauto"
+        applicationId = "com.shubhamsinha2009.cartube"
         minSdk = 29
         targetSdk = 35
         versionCode = 13
@@ -25,13 +25,13 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
-    // Lists the values-* languages for Android 13+'s per-app language setting (Settings > Apps > YT Auto > Language);
+    // Lists the values-* languages for Android 13+'s per-app language setting (Settings > Apps > CarTube > Language);
     // the default language is in res/resources.properties.
     androidResources { generateLocaleConfig = true }
 }
 
-// APK named yt-auto-<version>-<buildType>.apk
-base.archivesName = "yt-auto-" + android.defaultConfig.versionName
+// APK named cartube-<version>-<buildType>.apk
+base.archivesName = "cartube-" + android.defaultConfig.versionName
 
 // One line per passed test: the spec checks are proven by these lines.
 tasks.withType<Test>().configureEach {
